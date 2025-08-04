@@ -1,0 +1,2 @@
+# insan
+pagawa ni ateeeeeeeeeeeeeeeeeee
