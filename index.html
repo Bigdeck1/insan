@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notes App</title>
+  <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+  <div class="auth-container" id="auth-container">
+    <h2>Login / Register</h2>
+    <input type="text" id="username" placeholder="Username" />
+    <input type="password" id="password" placeholder="Password" />
+    <button onclick="register()">Register</button>
+    <button onclick="login()">Login</button>
+    <p id="auth-msg"></p>
+  </div>
+
+  <div class="app-container hidden" id="app-container">
+    <h2></h2>
+    <div class="note-form">
+      <input type="text" id="topic" placeholder="Topic" />
+      <input type="date" id="date" />
+      <textarea id="content" placeholder="Content..."></textarea>
+      <button onclick="addNote()">Add Note</button>
+      <input type="text" id="search" placeholder="Search..." oninput="searchNotes()" />
+    </div>
+
+    <div class="notes" id="notes"></div>
+  </div>
+
+  <script src="sc.js"></script>
+</body>
+</html>

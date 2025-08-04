@@ -1,0 +1,88 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #1e1e2f;
+  color: white;
+  margin: 0;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+}
+
+.auth-container, .app-container {
+  max-width: 600px;
+  margin: auto;
+}
+
+input, textarea, button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #5a62f2;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #4047c7;
+}
+
+textarea {
+  resize: vertical;
+  height: 100px;
+}
+
+.note {
+  background-color: #2a2a3d;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+  position: relative;
+}
+
+
+.note h3 {
+  margin: 0;
+}
+
+.note-buttons {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+button:hover {
+  background-color: #4047c7;
+  transform: scale(1.02);
+  transition: 0.2s;
+}
+
+
+.note-buttons button {
+  margin-left: 5px;
+}
+
+.hidden {
+  display: none;
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.app-container.animated {
+  animation: fadeSlide 0.5s ease-out;
+}
